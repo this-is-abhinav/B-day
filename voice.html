@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Listen</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<section class="voice-wrap">
+
+<div class="player">
+
+  <div class="cover portrait">
+    <img src="assets/cover.jpg" alt="memory">
+  </div>
+
+  <div class="progress">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <div class="controls">
+
+    <button onclick="openPopup('pdf', 'assets/letter.pdf')">📄</button>
+    <button id="playBtn" class="play">▶</button>
+    <button onclick="next('choose.html')" class="icon">⏭</button>
+
+  </div>
+
+</div>
+
+<!-- POPUP OVERLAY -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+
+    <span class="close" onclick="closePopup()">×</span>
+
+    <!-- IMAGE -->
+    <img id="popupImg" src="" alt="memory">
+
+    <!-- PDF -->
+    <iframe id="popupPdf"></iframe>
+
+  </div>
+</div>
+
+<audio id="audio">
+  <source src="assets/audio/message.mp3" type="audio/mpeg">
+</audio>
+
+</section>
+
+<script src="script.js"></script>
+
+<script>
+const audio = document.getElementById("audio");
+const playBtn = document.getElementById("playBtn");
+const nextBtn = document.getElementById("nextBtn");
+const title = document.getElementById("voiceTitle");
+
+playBtn.onclick = () => {
+  audio.play();
+
+  playBtn.style.display = "none";
+
+  title.style.opacity = "0.4";
+
+  document.body.classList.add("playing");
+};
+
+audio.onended = () => {
+  nextBtn.style.opacity = "1";
+};
+</script>
+
+</body>
+</html>

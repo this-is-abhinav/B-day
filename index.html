@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Start</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="hearts"></div>
+
+<div class="spotlight">
+  <div class="intro">
+
+    <img src="assets/anime.png" class="avatar" alt="anime">
+
+    <p id="introText"></p>
+
+    <button id="nextBtn" onclick="next('story.html')">Let me show you 💖</button>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const text = 'Hey <span class="highlight">baby</span>… I made something for you ❤️';
+
+  setTimeout(() => {
+    typeHTML("introText", text, 35);
+  }, 800);
+
+  setTimeout(() => {
+    document.getElementById("nextBtn").style.opacity = "1";
+  }, 2500);
+
+});
+</script>
+
+</body>
+</html>

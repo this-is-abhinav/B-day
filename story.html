@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Story</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body class="letter-theme">
+
+<section class="letter-section">
+
+  <div class="letter-card">
+
+    <p id="storyText"></p>
+
+    <p id="secret" class="secret">
+      There’s something I didn’t tell you…
+    </p>
+
+    <button id="nextBtn" onclick="next('voice.html')">
+      Continue
+    </button>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+
+<script>
+const story = [
+  "I don’t think you realize what you’ve done to me.",
+  "",
+  "You walked into my life like it was nothing…",
+  "like just another normal day.",
+  "But for me, it wasn’t normal anymore after that.",
+  "",
+  "Something shifted. Quietly… but completely.",
+  "",
+  "You didn’t try to impress me.",
+  "You didn’t try to be perfect.",
+  "You were just… you.",
+  "And somehow, that was enough to change everything.",
+  "",
+  "Now it’s strange—",
+  "because the little things remind me of you.",
+  "Songs, random places, even silence sometimes.",
+  "It all somehow leads back to you.",
+  "",
+  "And I hate how easily you’ve become",
+  "the best part of my day.",
+  "",
+  "Not in a dramatic, movie-type way…",
+  "but in a real way.",
+  "In the way where I feel calmer when I talk to you,",
+  "where my mind slows down when you’re around,",
+  "where things just feel… right.",
+  "",
+  "There’s something I’ve never said properly—",
+  "I don’t just like you.",
+  "I don’t just “care” about you.",
+  "",
+  "I chose you.",
+  "And I keep choosing you.",
+  "Every day. Without even thinking twice.",
+  "",
+  "Not because I have to…",
+  "but because I don’t want anyone else.",
+  "",
+  "You’ve seen my flaws, my overthinking, my moods…",
+  "and you didn’t walk away.",
+  "",
+  "That matters more than you think.",
+  "",
+  "I don’t know what the future looks like.",
+  "But I do know this—",
+  "if you’re in it, I’m not scared of anything.",
+  "",
+  "So today isn’t just your birthday to me…",
+  "it’s the day I celebrate the person",
+  "who unknowingly became my peace, my chaos,",
+  "and everything in between."
+];
+
+setTimeout(() => {
+  typeLines("storyText", story);
+}, 1000);
+</script>
+
+</body>
+</html>
